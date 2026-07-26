@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard - MediCare Hospital</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-hospital"></i>
+        MediCare Hospital
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="book-appointment.html" class="nav-link">Book Appointment</a></li>
+        <li><a href="appointment-history.html" class="nav-link">History</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="login.html" class="nav-link" id="navLogin">Login</a></li>
+        <li><a href="register.html" class="nav-link btn-nav" id="navRegister">Register</a></li>
+        <li><a href="#" class="nav-link" id="navDashboard" style="display:none;">Dashboard</a></li>
+        <li><a href="#" class="nav-link" id="navLogout" style="display:none;">Logout</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Patient Dashboard -->
+  <section class="dashboard-section" id="patientDashboard">
+    <div class="container">
+      <div class="dashboard-header">
+        <h1>Welcome, <span id="welcomeName">Patient</span></h1>
+        <div>
+          <a href="book-appointment.html" class="btn btn-primary btn-sm">Book Appointment</a>
+          <button id="logoutBtn" class="btn btn-danger btn-sm">Logout</button>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="dashboard-grid">
+        <div class="dash-card fade-in">
+          <div class="dash-card-icon blue"><i class="fas fa-calendar-check"></i></div>
+          <h3 id="totalAppointments">0</h3>
+          <p>Total Appointments</p>
+        </div>
+        <div class="dash-card fade-in">
+          <div class="dash-card-icon green"><i class="fas fa-heartbeat"></i></div>
+          <h3>Good</h3>
+          <p>Health Status</p>
+        </div>
+        <div class="dash-card fade-in">
+          <div class="dash-card-icon orange"><i class="fas fa-file-medical"></i></div>
+          <h3>Active</h3>
+          <p>Medical Records</p>
+        </div>
+        <div class="dash-card fade-in">
+          <div class="dash-card-icon red"><i class="fas fa-bell"></i></div>
+          <h3>2</h3>
+          <p>Notifications</p>
+        </div>
+      </div>
+
+      <!-- Welcome Card & Profile -->
+      <div class="dashboard-row">
+        <div class="dashboard-panel fade-in">
+          <h3><i class="fas fa-calendar-alt"></i> Upcoming Appointments</h3>
+          <div id="upcomingAppointments">
+            <p style="color: var(--gray-500); font-size: 0.9rem;">Loading...</p>
+          </div>
+        </div>
+        <div class="dashboard-panel profile-card fade-in">
+          <h3>My Profile</h3>
+          <div class="profile-avatar"><i class="fas fa-user"></i></div>
+          <h4 id="profileName">Patient Name</h4>
+          <span id="profileEmail">email@example.com</span>
+          <ul class="profile-details">
+            <li><span>Phone</span><span id="profilePhone">N/A</span></li>
+            <li><span>Gender</span><span id="profileGender">N/A</span></li>
+            <li><span>Role</span><span>Patient</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Medical History & Recent Activity -->
+      <div class="dashboard-row">
+        <div class="dashboard-panel fade-in">
+          <h3><i class="fas fa-notes-medical"></i> Medical History</h3>
+          <div id="medicalHistory">
+            <p style="color: var(--gray-500); font-size: 0.9rem;">Loading...</p>
+          </div>
+        </div>
+        <div class="dashboard-panel fade-in">
+          <h3><i class="fas fa-history"></i> Recent Activity</h3>
+          <div id="recentActivity">
+            <p style="color: var(--gray-500); font-size: 0.9rem;">Loading...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+  <script src="doctors.js"></script>
+  <script src="appointment.js"></script>
+</body>
+</html>

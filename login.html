@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - MediCare Hospital</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-hospital"></i>
+        MediCare Hospital
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="book-appointment.html" class="nav-link">Book Appointment</a></li>
+        <li><a href="appointment-history.html" class="nav-link">History</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="login.html" class="nav-link active" id="navLogin">Login</a></li>
+        <li><a href="register.html" class="nav-link btn-nav" id="navRegister">Register</a></li>
+        <li><a href="#" class="nav-link" id="navDashboard" style="display:none;">Dashboard</a></li>
+        <li><a href="#" class="nav-link" id="navLogout" style="display:none;">Logout</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Login Form -->
+  <section class="auth-section">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <i class="fas fa-hospital"></i>
+      </div>
+      <h2>Welcome Back</h2>
+      <p class="auth-subtitle">Sign in to access your dashboard</p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email">
+          <div class="error-msg" id="emailError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password">
+          <div class="error-msg" id="passwordError"></div>
+        </div>
+
+        <div class="form-check">
+          <input type="checkbox" id="rememberMe">
+          <label for="rememberMe">Remember Me</label>
+        </div>
+
+        <a href="#" class="forgot-link">Forgot Password?</a>
+
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+      </form>
+
+      <div class="form-footer">
+        Don't have an account? <a href="register.html">Register here</a>
+      </div>
+
+      <div style="margin-top: 20px; padding: 12px; background: var(--primary-light); border-radius: var(--radius-sm); font-size: 0.82rem; color: var(--gray-700);">
+        <strong>Demo Doctor Login:</strong><br>
+        Email: doctor@hospital.com<br>
+        Password: doctor123
+      </div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - MediCare Hospital</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-hospital"></i>
+        MediCare Hospital
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="book-appointment.html" class="nav-link active">Book Appointment</a></li>
+        <li><a href="appointment-history.html" class="nav-link">History</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="login.html" class="nav-link" id="navLogin">Login</a></li>
+        <li><a href="register.html" class="nav-link btn-nav" id="navRegister">Register</a></li>
+        <li><a href="#" class="nav-link" id="navDashboard" style="display:none;">Dashboard</a></li>
+        <li><a href="#" class="nav-link" id="navLogout" style="display:none;">Logout</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Book Appointment Form -->
+  <section class="appointment-section">
+    <div class="container">
+      <div class="appointment-card fade-in">
+        <h2><i class="fas fa-calendar-plus"></i> Book an Appointment</h2>
+        <div class="success-msg" id="appointmentSuccess"></div>
+
+        <form id="appointmentForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="patientName">Patient Name</label>
+              <input type="text" id="patientName" placeholder="Enter patient name">
+              <div class="error-msg" id="patientNameError"></div>
+            </div>
+            <div class="form-group">
+              <label for="patientEmail">Email</label>
+              <input type="email" id="patientEmail" placeholder="Enter email address">
+              <div class="error-msg" id="patientEmailError"></div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="patientPhone">Phone Number</label>
+              <input type="tel" id="patientPhone" placeholder="Enter phone number">
+              <div class="error-msg" id="patientPhoneError"></div>
+            </div>
+            <div class="form-group">
+              <label for="doctorSelect">Select Doctor</label>
+              <select id="doctorSelect">
+                <option value="">Select a Doctor</option>
+              </select>
+              <div class="error-msg" id="doctorSelectError"></div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="department">Department</label>
+              <input type="text" id="department" placeholder="Auto-filled from doctor" readonly>
+              <div class="error-msg" id="departmentError"></div>
+            </div>
+            <div class="form-group">
+              <label for="appointmentDate">Preferred Date</label>
+              <input type="date" id="appointmentDate">
+              <div class="error-msg" id="appointmentDateError"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="appointmentTime">Preferred Time</label>
+            <select id="appointmentTime">
+              <option value="">Select Time</option>
+              <option value="08:00">8:00 AM</option>
+              <option value="09:00">9:00 AM</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="12:00">12:00 PM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="15:00">3:00 PM</option>
+              <option value="16:00">4:00 PM</option>
+              <option value="17:00">5:00 PM</option>
+            </select>
+            <div class="error-msg" id="appointmentTimeError"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="symptoms">Symptoms / Reason for Visit</label>
+            <textarea id="symptoms" placeholder="Describe your symptoms or reason for the appointment..."></textarea>
+            <div class="error-msg" id="symptomsError"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit Appointment</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3><i class="fas fa-hospital"></i> MediCare Hospital</h3>
+          <p>Providing quality healthcare services with compassion and excellence.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="book-appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Cardiology</a></li>
+            <li><a href="#">Neurology</a></li>
+            <li><a href="#">Pediatrics</a></li>
+            <li><a href="#">Emergency Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Medical Center Drive, Health City, HC 10001</li>
+            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@medicarehospital.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MediCare Hospital. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="doctors.js"></script>
+  <script src="appointment.js"></script>
+</body>
+</html>

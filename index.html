@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare Hospital - Quality Healthcare You Can Trust</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-hospital"></i>
+        MediCare Hospital
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="book-appointment.html" class="nav-link">Book Appointment</a></li>
+        <li><a href="appointment-history.html" class="nav-link">History</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="login.html" class="nav-link" id="navLogin">Login</a></li>
+        <li><a href="register.html" class="nav-link btn-nav" id="navRegister">Register</a></li>
+        <li><a href="#" class="nav-link" id="navDashboard" style="display:none;">Dashboard</a></li>
+        <li><a href="#" class="nav-link" id="navLogout" style="display:none;">Logout</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fas fa-star"></i> Trusted Since 1985</span>
+        <h1>Your Health Is Our Top Priority</h1>
+        <p>MediCare Hospital provides world-class medical care with compassion. Our team of expert doctors and modern facilities ensure you receive the best treatment possible.</p>
+        <div class="hero-buttons">
+          <a href="book-appointment.html" class="btn btn-white">Book Appointment</a>
+          <a href="doctors.html" class="btn btn-outline" style="color:#fff; border-color:#fff;">Find a Doctor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome Section -->
+  <section class="section welcome">
+    <div class="container">
+      <div class="welcome-grid">
+        <div class="welcome-image fade-in">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&h=500&q=80" alt="Hospital reception and staff">
+        </div>
+        <div class="welcome-text fade-in">
+          <h2>Welcome to MediCare Hospital</h2>
+          <p>For over three decades, MediCare Hospital has been a beacon of hope and healing in our community. We combine advanced medical technology with a personal touch to deliver exceptional healthcare services.</p>
+          <p>Our dedicated team of physicians, nurses, and support staff work around the clock to ensure every patient receives individualized care in a comfortable, safe environment.</p>
+          <ul class="welcome-features">
+            <li><i class="fas fa-check-circle"></i> 24/7 Emergency Services</li>
+            <li><i class="fas fa-check-circle"></i> Board-Certified Specialists</li>
+            <li><i class="fas fa-check-circle"></i> State-of-the-Art Equipment</li>
+            <li><i class="fas fa-check-circle"></i> Patient-Centered Care Approach</li>
+          </ul>
+          <a href="about.html" class="btn btn-primary" style="margin-top: 20px;">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Services -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Services</h2>
+        <p>Comprehensive healthcare services designed to meet all your medical needs under one roof.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+          <h3>Cardiology</h3>
+          <p>Advanced heart care including diagnostics, treatment, and preventive cardiology programs.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fas fa-brain"></i></div>
+          <h3>Neurology</h3>
+          <p>Expert care for neurological disorders, stroke management, and brain health assessments.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fas fa-baby"></i></div>
+          <h3>Pediatrics</h3>
+          <p>Specialized healthcare for infants, children, and adolescents in a child-friendly environment.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fas fa-bone"></i></div>
+          <h3>Orthopedics</h3>
+          <p>Treatment for bone, joint, and muscle conditions including sports injuries and joint replacement.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fas fa-microscope"></i></div>
+          <h3>Laboratory</h3>
+          <p>Full-service diagnostic lab with rapid results for blood tests, imaging, and pathology.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fas fa-ambulance"></i></div>
+          <h3>Emergency Care</h3>
+          <p>Round-the-clock emergency department staffed with trauma specialists and critical care teams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialist Doctors -->
+  <section class="section" style="background: var(--gray-50);">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Specialist Doctors</h2>
+        <p>Meet our team of experienced and dedicated medical professionals.</p>
+      </div>
+      <div class="doctors-grid">
+        <div class="doctor-card fade-in">
+          <div class="doctor-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&h=500&q=80" alt="Dr. Sarah Mitchell">
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Sarah Mitchell</h3>
+            <p class="doctor-dept">Cardiology</p>
+            <div class="doctor-meta">
+              <span><i class="fas fa-briefcase"></i> 15 Years Experience</span>
+              <span><i class="fas fa-clock"></i> Mon - Fri, 9AM - 5PM</span>
+            </div>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-img-wrap">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&h=500&q=80" alt="Dr. James Anderson">
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. James Anderson</h3>
+            <p class="doctor-dept">Neurology</p>
+            <div class="doctor-meta">
+              <span><i class="fas fa-briefcase"></i> 12 Years Experience</span>
+              <span><i class="fas fa-clock"></i> Mon - Sat, 10AM - 6PM</span>
+            </div>
+          </div>
+        </div>
+        <div class="doctor-card fade-in">
+          <div class="doctor-img-wrap">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=400&h=500&q=80" alt="Dr. Emily Chen">
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Emily Chen</h3>
+            <p class="doctor-dept">Pediatrics</p>
+            <div class="doctor-meta">
+              <span><i class="fas fa-briefcase"></i> 10 Years Experience</span>
+              <span><i class="fas fa-clock"></i> Tue - Sat, 8AM - 4PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="doctors.html" class="btn btn-primary">View All Doctors</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Section -->
+  <section class="emergency">
+    <div class="container">
+      <div class="emergency-grid">
+        <div class="emergency-content fade-in">
+          <h2>24/7 Emergency Services</h2>
+          <p>Medical emergencies can happen at any time. Our emergency department is fully equipped and staffed 24 hours a day, 7 days a week to provide immediate, life-saving care when you need it most.</p>
+          <div class="emergency-phone">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <small style="opacity:0.8;">Emergency Hotline</small>
+              <span>+1 (800) 555-0911</span>
+            </div>
+          </div>
+        </div>
+        <div class="emergency-image fade-in">
+          <img src="https://images.unsplash.com/photo-1583511655826-05700d52f040?w=800&q=80" alt="Ambulance emergency service">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Why Choose Us</h2>
+        <p>Discover what makes MediCare Hospital the preferred choice for thousands of patients.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card fade-in">
+          <i class="fas fa-user-md"></i>
+          <h3>Expert Doctors</h3>
+          <p>Board-certified specialists with years of clinical experience.</p>
+        </div>
+        <div class="why-card fade-in">
+          <i class="fas fa-hospital-alt"></i>
+          <h3>Modern Facilities</h3>
+          <p>Cutting-edge medical equipment and comfortable patient rooms.</p>
+        </div>
+        <div class="why-card fade-in">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3>Compassionate Care</h3>
+          <p>We treat every patient with dignity, respect, and empathy.</p>
+        </div>
+        <div class="why-card fade-in">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Affordable Pricing</h3>
+          <p>Transparent pricing with flexible payment and insurance options.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patient Testimonials -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Patient Testimonials</h2>
+        <p>Hear what our patients have to say about their experience at MediCare Hospital.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"The staff at MediCare Hospital treated me with such kindness during my surgery recovery. Dr. Mitchell explained everything clearly and made me feel at ease throughout the process."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Michael Johnson">
+            <div>
+              <h4>Michael Johnson</h4>
+              <span>Cardiology Patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"I brought my daughter here for a pediatric checkup and Dr. Chen was absolutely wonderful with her. The children's ward is colorful and welcoming. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah Williams">
+            <div>
+              <h4>Sarah Williams</h4>
+              <span>Parent of Pediatric Patient</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>"After my knee surgery, the physiotherapy team helped me get back on my feet faster than I expected. The entire orthopedics department is top-notch."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Robert Davis">
+            <div>
+              <h4>Robert Davis</h4>
+              <span>Orthopedics Patient</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item fade-in">
+          <h3 data-target="35" data-suffix="+">0</h3>
+          <p>Years of Experience</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3 data-target="50" data-suffix="+">0</h3>
+          <p>Expert Doctors</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3 data-target="10000" data-suffix="+">0</h3>
+          <p>Happy Patients</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3 data-target="15" data-suffix="">0</h3>
+          <p>Departments</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3><i class="fas fa-hospital"></i> MediCare Hospital</h3>
+          <p>Providing quality healthcare services with compassion and excellence. Your health and well-being are our highest priorities.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="book-appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Cardiology</a></li>
+            <li><a href="#">Neurology</a></li>
+            <li><a href="#">Pediatrics</a></li>
+            <li><a href="#">Emergency Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Medical Center Drive, Health City, HC 10001</li>
+            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@medicarehospital.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 MediCare Hospital. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
